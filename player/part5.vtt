@@ -1,0 +1,231 @@
+WEBVTT
+
+00:00:00.434 --> 00:00:02.276
+We're back in an organoid.
+
+00:00:02.335 --> 00:00:05.048
+This time, the stakes are a side effect.
+
+00:00:05.107 --> 00:00:09.405
+Can a treatment help fight cancer and
+hurt healthy tissue at the same time?
+
+00:00:09.464 --> 00:00:12.574
+Jennifer Rosenbluth's team is
+developing organoid systems
+
+00:00:12.633 --> 00:00:15.267
+to study immunotherapy toxicity.
+
+00:00:15.366 --> 00:00:19.228
+Three pieces of earlier work show you
+exactly why joining these measurements
+
+00:00:19.287 --> 00:00:21.922
+is hard. Start with the images.
+
+00:00:21.941 --> 00:00:26.516
+In a breast cancer organoid study,
+researchers took pictures every six hours
+
+00:00:26.615 --> 00:00:29.368
+for three days in one drug experiment.
+
+00:00:29.427 --> 00:00:32.616
+Then they broke the cells
+open to measure survival.
+
+00:00:32.715 --> 00:00:35.230
+Those cultures lacked immune cells.
+
+00:00:35.250 --> 00:00:37.686
+In a separate preprint
+from Amy Herr’s group,
+
+00:00:37.745 --> 00:00:42.201
+the best result was over fourteen hundred
+protein forms in one imaged breast
+
+00:00:42.221 --> 00:00:46.202
+cancer cell. That measurement
+also consumed the cell.
+
+00:00:46.222 --> 00:00:47.945
+Now look at the patient clock.
+
+00:00:47.964 --> 00:00:51.470
+In a preprint from Amrita Basu
+and colleagues, sixty-one
+
+00:00:51.529 --> 00:00:54.480
+of four hundred eighty-two
+women receiving immunotherapy
+
+00:00:54.539 --> 00:00:58.045
+with chemotherapy developed
+an underactive thyroid.
+
+00:00:58.065 --> 00:01:00.936
+The median onset was ninety-nine days.
+
+00:01:00.956 --> 00:01:03.313
+These are three separate studies.
+
+00:01:03.333 --> 00:01:06.363
+What we'd love to connect is
+an early change in a dish
+
+00:01:06.422 --> 00:01:08.660
+to a later injury in a person.
+
+00:01:08.719 --> 00:01:11.037
+That connection needs its own experiment.
+
+00:01:11.843 --> 00:01:13.623
+Come back to the gold cell.
+
+00:01:13.763 --> 00:01:17.303
+Fifteen approaches, and look at
+what we're actually holding.
+
+00:01:17.363 --> 00:01:21.673
+A spectrum from a voxel, a fluid
+sample from a neighborhood, a pair
+
+00:01:21.683 --> 00:01:26.353
+of proteins on a tissue section,
+a movie of a whole organoid.
+
+00:01:26.363 --> 00:01:29.753
+There is no shared cell
+ID across these studies.
+
+00:01:29.763 --> 00:01:32.513
+So here's how I'd start
+Space-Temp's model.
+
+00:01:32.523 --> 00:01:36.873
+Give each observation an address,
+a time window, a measurement type,
+
+00:01:36.883 --> 00:01:38.993
+and a record of the intervention.
+
+00:01:39.003 --> 00:01:41.793
+Draw the area the sensor actually sampled.
+
+00:01:41.803 --> 00:01:45.913
+If a spot covers six cells, train
+against their combined signal.
+
+00:01:45.923 --> 00:01:48.743
+Leave missing measurements
+marked as missing.
+
+00:01:48.763 --> 00:01:50.913
+First, try reconstruction.
+
+00:01:50.923 --> 00:01:52.793
+Take the public tonsil study.
+
+00:01:52.803 --> 00:01:55.823
+Give a model the RNA counts at each spot.
+
+00:01:55.923 --> 00:01:57.943
+Hide the protein proximity counts.
+
+00:01:58.243 --> 00:02:01.823
+Fit a simple regularized
+regression on one donor.
+
+00:02:01.843 --> 00:02:05.103
+Predict the other. Swap donors and repeat.
+
+00:02:05.203 --> 00:02:08.423
+Does the model beat guessing the
+training average for each pair?
+
+00:02:08.723 --> 00:02:10.583
+Look at the errors on the tissue map.
+
+00:02:10.963 --> 00:02:14.743
+Second, try forecasting.
+Take the nanoneedle data.
+
+00:02:15.043 --> 00:02:19.063
+Line up the day zero and day five
+maps using tissue landmarks.
+
+00:02:19.363 --> 00:02:22.663
+Use the starting map and the
+treatment to predict the later one.
+
+00:02:22.883 --> 00:02:26.183
+Keep every slice from one
+mouse brain out of training.
+
+00:02:26.403 --> 00:02:28.503
+Rotate through all three brains.
+
+00:02:28.723 --> 00:02:33.383
+Can you beat copying day zero, or adding
+the average drift seen in controls?
+
+00:02:33.683 --> 00:02:36.903
+Two donors and three brains
+make these pilot tests.
+
+00:02:37.203 --> 00:02:40.903
+Even perfect scores wouldn't tell us
+whether the gold cell will recover.
+
+00:02:41.203 --> 00:02:44.263
+To connect these tasks,
+we need a new experiment.
+
+00:02:44.563 --> 00:02:47.383
+Follow the same organoid by live imaging,
+
+00:02:47.403 --> 00:02:49.873
+record local chemistry at known times,
+
+00:02:49.883 --> 00:02:53.143
+then register a final molecular
+map back to the movie.
+
+00:02:53.443 --> 00:02:56.023
+Now pause the movie before the outcome.
+
+00:02:56.323 --> 00:02:59.543
+Give the model only the past
+and the planned intervention.
+
+00:02:59.843 --> 00:03:03.273
+Ask it to draw the next molecular
+map and predict which parts
+
+00:03:03.283 --> 00:03:04.983
+of the tissue will change shape.
+
+00:03:05.283 --> 00:03:08.183
+Keep a whole new donor
+hidden until the end.
+
+00:03:08.243 --> 00:03:10.983
+Remember that cell that looked
+like it was doing nothing?
+
+00:03:11.283 --> 00:03:12.983
+That's the test I'd want to see.
+
+00:03:13.203 --> 00:03:16.023
+The model points to it before
+anything looks different.
+
+00:03:16.323 --> 00:03:20.073
+Then we keep watching, and let the
+living tissue tell us whether the
+
+00:03:20.083 --> 00:03:21.283
+prediction was right.
+

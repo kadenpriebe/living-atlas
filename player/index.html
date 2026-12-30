@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070e19">
+<title>The Living Atlas | Space-Temp</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--bg:#070e19;--ink:#f4f7fd;--muted:#afc2d7;--line:#223344;--accent:#77ebd0;--gold:#ffce79}
+body{margin:0;color:var(--ink);background:radial-gradient(1100px 700px at 32% 26%,#102338,transparent 75%),var(--bg);background-attachment:fixed;font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer}a{text-underline-offset:4px}button{border:0;background:none}button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:2px}button:hover,a:hover{color:var(--accent)}button:disabled{opacity:.32;cursor:default}svg{flex:none}[hidden]{display:none!important}
+main{max-width:1680px;margin:0 auto;padding:0 clamp(22px,4.5vw,78px) 44px}
+header,.brand,.right,.now,.switch,.chaphead,.under{display:flex;align-items:center}
+header{justify-content:space-between;padding:23px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:670;font-size:1.175rem;letter-spacing:-.04em;gap:11px}
+.right{gap:20px;color:var(--muted);font-size:.93rem}
+.right a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.right svg{width:18px;height:18px}
+main>section{margin-top:clamp(28px,3.8vw,54px);display:grid;align-items:start;grid-template-columns:minmax(0,1fr) clamp(320px,27vw,416px);gap:clamp(24px,3.45vw,60px)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.4rem,3.9vw,4.35rem);font-weight:600;line-height:1.1;letter-spacing:-.055em}
+.dek{margin:10px 0 24px;color:var(--muted);line-height:1.5;font-size:1.0625rem}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#040b16;box-shadow:0 15px 46px #0004;border:1px solid #2b3b50;border-radius:14px}
+video{background:#030916;height:100%;width:100%;display:block}video::cue{color:#fff;background:#030812e8}
+#cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;color:#071321;background:transparent;padding:0}
+#cover span{width:78px;height:78px;border-radius:100%;display:flex;align-items:center;justify-content:center;background:#ebfff9;box-shadow:0 6px 45px #01091cb0;transition:transform .16s}
+#cover:hover span{transform:scale(1.075);background:var(--accent)}
+#cover svg{width:36%;height:36%;margin-left:5%}
+.track{display:flex;gap:4px;margin-top:14px}
+.track button{border-radius:4px;padding:8px 0;position:relative;background:transparent}
+.track button:before{content:'';display:block;height:4px;background:linear-gradient(to right,var(--accent) var(--p,0%),#34465d var(--p,0%));border-radius:2px}
+.track button:hover:before{background:var(--gold)}
+.now{justify-content:space-between;gap:10px;margin-top:12px}
+#lead,.caption,.duration,time,.ticker{font-variant-numeric:tabular-nums}
+#lead{color:var(--accent);font-size:.92rem;font-weight:550}
+h2{font-size:clamp(1.125rem,1.75vw,1.65rem);letter-spacing:-.025em;font-weight:550;margin-top:3px;line-height:1.25}
+.switch{gap:10px;flex-shrink:0}#cc{font-weight:640;letter-spacing:.02em;font-size:.9rem}#cc[aria-pressed="true"]{background:var(--accent);color:#041223;border-color:var(--accent)}.switch button{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#142337;border:1px solid #2d425a}
+.switch svg{width:17px;height:17px}
+.under{justify-content:space-between;color:var(--muted);font-size:.92rem;margin-top:20px;gap:14px}.ticker{white-space:nowrap}
+#resume{display:block;margin:12px 0 0;color:var(--gold);padding:8px 0;text-decoration:underline;text-underline-offset:4px;text-align:left}
+#message{color:var(--gold);font-size:.95rem;margin-top:14px}
+.chaphead{justify-content:space-between;padding:6px 0 16px;border-bottom:1px solid var(--line)}h3{font-weight:580;font-size:1.225rem;letter-spacing:-.02em}
+.duration{font-size:.91rem;color:var(--muted)}
+#chapters{margin-top:10px;overflow:auto;scrollbar-width:thin;scrollbar-color:#344961 transparent;padding-right:7px;max-height:clamp(470px,calc(100dvh - 225px),900px)}
+.chapter{width:100%;display:grid;grid-template-columns:84px minmax(0,1fr);gap:13px;align-items:center;text-align:left;padding:13px 10px;border-radius:8px;position:relative}
+.chapter img{display:block;width:100%;height:auto;border-radius:5px;aspect-ratio:16/9;object-fit:cover;border:1px solid #ffffff1a}
+.chapter:hover{background:#122135}
+.chapter[aria-current="true"]{background:#122d38;color:var(--accent)}
+.chapter[aria-current="true"] img{border-color:#66cebc}
+.chapter b{font-weight:550;font-size:1rem;line-height:1.22;display:block;letter-spacing:-.012em}
+.chapter small{color:var(--muted);font-size:.87rem;display:block;margin:5px 0 0}
+.chapter time{color:var(--gold);margin-right:9px;font-size:.85rem}
+@media(max-width:1020px){main{padding-inline:26px}main>section{gap:21px;grid-template-columns:minmax(0,1fr) 304px}.chapter{grid-template-columns:69px 1fr;gap:10px}.under{font-size:.88rem}}
+@media(max-width:850px){main{padding:0 20px 32px}main>section{display:block;margin-top:24px}.brand{font-size:1.08rem}.right{font-size:.875rem;gap:10px}header{padding:16px 0}.right svg{width:16px}.stage{border-radius:10px}.chapter{grid-template-columns:101px 1fr;padding:12px 9px;gap:15px}.chapter b{font-size:1.025rem}#chapters{max-height:none;margin-top:8px;padding-right:0}.chaphead{margin-top:30px}h1{font-size:2.3rem}.dek{font-size:1rem;margin:7px 0 20px}.switch{gap:8px}.track{margin-top:7px;gap:2px}.now{margin-top:6px}#cover span{width:58px;height:58px}.under{align-items:flex-start;margin-top:16px}}
+@media(max-width:520px){.stage{margin-inline:-20px;border-radius:0;border:0}h1{font-size:2.065rem}.chapter{grid-template-columns:83px minmax(0,1fr);gap:12px}.right a{gap:5px}.brand svg{width:29px}.right .caption{display:none}.chapter small{font-size:.86rem}.switch button{width:39px;height:39px}.under{font-size:.87rem}#lead{font-size:.875rem}.chapter time{margin-right:7px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg width="34" height="34" viewBox="0 0 38 38" fill="none" stroke="#76f0ce" stroke-width="1.7" aria-hidden="true"><path d="M35 18Q36 26 31 31Q19 39 9 31T5 10Q10 1 21 3T35 18Z"/><circle cx="15" cy="13" r="6"/><circle cx="13" cy="25" r="4.5"/><circle cx="25" cy="23" r="6"/><circle cx="26.5" cy="11.5" r="2" fill="#ffcc74" stroke="#ffcc74"/></svg>Space-Temp</div>
+<div class="right"><span class="caption">19:40 &nbsp; · &nbsp; English CC</span><a id="direct" href="part1.mp4" target="_blank" rel="noopener">Open this part <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path fill="currentColor" stroke="none" d="M8 6.2v7.6L14 10Z"/></svg></a></div></header>
+<section>
+<div>
+<h1>The Living Atlas</h1>
+<p class="dek">How 15 Biohub teams are working to measure molecular changes in living tissue.</p>
+<div class="stage" id="stage">
+<video id="film" controls playsinline preload="metadata" aria-label="The Living Atlas" poster="poster.jpg" src="part1.mp4?v=full"><track kind="captions" src="part1.vtt" label="English" srclang="en"></video>
+<button id="cover" aria-label="Play the film" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2Q3 0 5.2 1L22 11Q23 12 22 13L5.2 23Q3 24 3 22Z" fill="currentColor"/></svg></span></button>
+</div>
+<div class="track" id="track" aria-label="Jump to a chapter"></div>
+<div class="now"><div><div id="lead">The vision &nbsp; / &nbsp; Space-Temp</div><h2 id="title">One organoid, two futures</h2></div>
+<div class="switch"><button id="cc" aria-label="English captions" title="English captions" aria-pressed="false">CC</button><button id="prev" aria-label="Previous chapter" title="Previous chapter" disabled><svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M2 2h2.5v14H2zm14 0L5 9l11 7z"/></svg></button><button id="next" title="Next chapter" aria-label="Next chapter"><svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M16 2h-2.5v14H16zM2 2l11 7L2 16z"/></svg></button></div></div>
+<div class="under"><span id="part">Part 1 of 5 · The next part plays automatically.</span><span class="ticker"><span id="time">00:00</span> / 19:40</span></div>
+<div id="message" role="status" hidden></div>
+<button id="resume" hidden></button>
+<noscript>Watch each part in order. <a href="part1.mp4">Part 1</a> · <a href="part2.mp4">Part 2</a> · <a href="part3.mp4">Part 3</a> · <a href="part4.mp4">Part 4</a> · <a href="part5.mp4">Part 5</a></noscript>
+</div>
+<div><div class="chaphead"><h3>Chapters</h3><span class="duration">17 chapters</span></div><nav id="chapters" aria-label="Chapters"></nav></div>
+</section>
+</main>
+<script src="timeline.js"></script><script src="player.js"></script>
+</body></html>

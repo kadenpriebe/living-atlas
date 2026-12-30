@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.731 --> 00:00:03.961
+Imagine trying to draw a city
+with no street addresses.
+
+00:00:03.971 --> 00:00:07.681
+All you know is how often pairs
+of people run into one another.
+
+00:00:07.691 --> 00:00:11.241
+Joshua Weinstein uses a
+molecular version of that idea.
+
+00:00:11.251 --> 00:00:15.281
+In DNA microscopy, give
+molecules unique tags.
+
+00:00:15.291 --> 00:00:17.601
+Make copies that spread out locally.
+
+00:00:17.611 --> 00:00:20.641
+Copies from nearby tags
+are more likely to meet.
+
+00:00:20.651 --> 00:00:23.734
+Record those encounters as
+links you can sequence.
+
+00:00:23.744 --> 00:00:27.841
+A computer works backward from that
+network, finding an arrangement in space
+
+00:00:27.851 --> 00:00:29.921
+that could explain those encounters.
+
+00:00:29.931 --> 00:00:32.321
+In one fixed zebrafish embryo,
+
+00:00:32.331 --> 00:00:36.081
+a three-dimensional reconstruction
+included twelve million molecular
+
+00:00:36.091 --> 00:00:40.241
+identifiers. You get relative positions
+without taking a conventional
+
+00:00:40.251 --> 00:00:41.281
+photograph.
+
+00:00:41.291 --> 00:00:43.481
+Now look at a newer preprint.
+
+00:00:43.491 --> 00:00:47.121
+Eight embryos, collected at
+three developmental ages.
+
+00:00:47.131 --> 00:00:49.948
+Each embryo contributes one snapshot.
+
+00:00:49.958 --> 00:00:53.041
+Put them in order and you see
+a story about development.
+
+00:00:53.051 --> 00:00:56.668
+You cannot rewind one embryo
+and follow its cells.
+
+00:00:56.678 --> 00:01:01.081
+The funded challenge is to write
+changing patterns into DNA inside living
+
+00:01:01.091 --> 00:01:04.511
+tissue. What would a molecular
+timestamp look like?
+
+00:01:05.117 --> 00:01:07.187
+Now watch these two proteins.
+
+00:01:07.197 --> 00:01:09.377
+Count them before and after.
+
+00:01:09.517 --> 00:01:13.057
+Same number. But look who
+just moved next to whom.
+
+00:01:13.197 --> 00:01:17.587
+Savaş Tay’s team wants to see
+proteins change partners over time.
+
+00:01:17.597 --> 00:01:20.707
+Their approach starts with
+probes that bind to proteins
+
+00:01:20.717 --> 00:01:23.147
+and carry little DNA labels.
+
+00:01:23.157 --> 00:01:26.627
+When two probes get close
+enough, their labels can join.
+
+00:01:26.637 --> 00:01:30.467
+Sequencing that pair tells you
+which two proteins were neighbors.
+
+00:01:30.477 --> 00:01:32.547
+In a study called Sprox-seq,
+
+00:01:32.557 --> 00:01:37.427
+the team measured thirty-two surface
+proteins in fixed human tonsil sections.
+
+00:01:37.437 --> 00:01:40.387
+That gives five hundred and
+twenty-eight possible pairs,
+
+00:01:40.397 --> 00:01:42.760
+counting each protein with itself.
+
+00:01:42.770 --> 00:01:45.307
+They compared the observations
+with what you would expect
+
+00:01:45.317 --> 00:01:50.227
+from crowding alone. Proximity is
+evidence, not proof of binding.
+
+00:01:50.237 --> 00:01:53.107
+Now imagine adding a
+time code to that pair.
+
+00:01:53.117 --> 00:01:56.387
+The Biohub project aims for a
+hundred and thirty proteins
+
+00:01:56.397 --> 00:02:01.027
+and over six thousand dimers,
+every half hour for several days.
+
+00:02:01.037 --> 00:02:05.187
+Those are targets. The public
+tonsil data give you RNA and
+
+00:02:05.197 --> 00:02:08.067
+proximity measurements
+together at each spot.
+
+00:02:08.077 --> 00:02:10.867
+That makes a great
+reconstruction question.
+
+00:02:10.877 --> 00:02:12.627
+Hide the protein measurements.
+
+00:02:12.637 --> 00:02:15.590
+How much can you recover from RNA alone?
+
+00:02:16.384 --> 00:02:18.587
+Let's build a tissue
+around the measurement.
+
+00:02:18.597 --> 00:02:20.854
+Those little islands are islets.
+
+00:02:20.864 --> 00:02:23.227
+They contain the cells that make insulin.
+
+00:02:23.237 --> 00:02:28.187
+In type one diabetes, immune cells
+attack those insulin-producing cells.
+
+00:02:28.197 --> 00:02:32.777
+Amin Ardestani and collaborators want
+to print a human pancreas model around
+
+00:02:32.797 --> 00:02:34.507
+channels that carry fluid.
+
+00:02:34.517 --> 00:02:38.987
+The idea is to bring together
+hormone-producing cells, digestive cells,
+
+00:02:38.997 --> 00:02:41.097
+and the cells that support them.
+
+00:02:41.237 --> 00:02:44.747
+First, how would we know we'd
+built a convincing pancreas?
+
+00:02:44.757 --> 00:02:47.760
+Compare maps of gene
+activity with real tissue.
+
+00:02:47.770 --> 00:02:51.267
+In a separate preprint, members
+of this team mapped more than one
+
+00:02:51.277 --> 00:02:56.267
+and a half million cells across twelve
+sections of developing human pancreas.
+
+00:02:56.277 --> 00:02:59.427
+Different donors give us
+snapshots of development.
+
+00:02:59.437 --> 00:03:01.414
+Now the proposed experiment.
+
+00:03:01.424 --> 00:03:05.787
+Introduce T cells. Sample proteins
+and metabolites near the islets
+
+00:03:05.797 --> 00:03:10.027
+with microneedles. Align the
+samples with images of the attack.
+
+00:03:10.037 --> 00:03:13.467
+Does a local signal rise
+before a cluster is damaged?
+
+00:03:13.477 --> 00:03:15.787
+Or only after cells start to die?
+
+00:03:15.797 --> 00:03:18.294
+That order changes what you can predict.
+
+00:03:18.304 --> 00:03:22.347
+A signal that arrives after injury
+might make a great damage marker,
+
+00:03:22.357 --> 00:03:24.497
+and a terrible warning.
+

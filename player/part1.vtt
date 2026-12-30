@@ -1,0 +1,309 @@
+WEBVTT
+
+00:00:00.440 --> 00:00:02.620
+Imagine this is your experiment.
+
+00:00:02.920 --> 00:00:06.030
+One living organoid, a tiny
+three-dimensional piece
+
+00:00:06.040 --> 00:00:07.900
+of tissue growing in a dish.
+
+00:00:08.200 --> 00:00:10.700
+Pick a cell. Let's follow the gold one.
+
+00:00:10.840 --> 00:00:14.220
+Now give the tissue a pulse
+of an inflammatory signal.
+
+00:00:14.280 --> 00:00:16.060
+Watch the edge fold inward.
+
+00:00:16.360 --> 00:00:17.820
+Two neighbors pull apart.
+
+00:00:18.120 --> 00:00:20.700
+And our cell? It hasn't moved an inch.
+
+00:00:20.920 --> 00:00:22.860
+Is it really doing nothing?
+
+00:00:23.000 --> 00:00:26.350
+Rewind. This time, keep
+the microscope running,
+
+00:00:26.360 --> 00:00:29.950
+and imagine we can also see
+every gene it switches on,
+
+00:00:29.960 --> 00:00:33.660
+the proteins it releases, the
+fats changing in its membrane.
+
+00:00:34.040 --> 00:00:38.620
+Look. A molecular response, long
+before we could see a change in shape.
+
+00:00:39.080 --> 00:00:43.420
+Now do that for every single
+cell, at every depth, over time.
+
+00:00:43.800 --> 00:00:46.020
+Give the organoid a digital twin.
+
+00:00:46.120 --> 00:00:49.820
+Pause them both here. Tell the twin
+we're going to remove the signal.
+
+00:00:50.120 --> 00:00:51.500
+Which cells will recover?
+
+00:00:51.800 --> 00:00:53.580
+Where will the tissue stay damaged?
+
+00:00:53.960 --> 00:00:56.860
+Press play on the real
+thing, and find out.
+
+00:00:57.000 --> 00:00:59.300
+That's the dream behind Space-Temp.
+
+00:00:59.400 --> 00:01:04.150
+The hard part is measuring enough of the
+same living tissue, again and again,
+
+00:01:04.160 --> 00:01:06.300
+to catch the model getting it wrong.
+
+00:01:06.440 --> 00:01:10.780
+Biohub funded fifteen teams to tackle
+pieces of that measurement problem.
+
+00:01:11.000 --> 00:01:14.340
+They study different systems,
+from skin to the brain.
+
+00:01:14.440 --> 00:01:17.580
+We'll use this one imaginary
+organoid as our map.
+
+00:01:17.880 --> 00:01:20.220
+Each time we dive in, ask yourself,
+
+00:01:20.520 --> 00:01:23.100
+what would actually end
+up in the data file?
+
+00:01:23.782 --> 00:01:25.961
+Start inside this ring of cells.
+
+00:01:26.180 --> 00:01:29.238
+Can we learn what they are made
+of without taking anything out?
+
+00:01:29.857 --> 00:01:31.636
+Shine a laser on one spot.
+
+00:01:32.015 --> 00:01:35.472
+A tiny fraction of the light comes
+back with a shift in energy,
+
+00:01:35.572 --> 00:01:36.991
+because molecules vibrate.
+
+00:01:37.371 --> 00:01:40.108
+Plot the shifts and you
+get a Raman spectrum.
+
+00:01:40.328 --> 00:01:44.465
+The peaks overlap, a bit like several
+instruments playing one chord.
+
+00:01:44.724 --> 00:01:47.142
+In a study from Molly
+Stevens and colleagues,
+
+00:01:47.162 --> 00:01:50.819
+a neural network separated recurring
+patterns in those spectra.
+
+00:01:51.119 --> 00:01:55.136
+Scan across a human neural organoid
+and you can see where lipid-rich
+
+00:01:55.196 --> 00:01:58.653
+and protein-rich regions sit
+around the hollow center of a ring
+
+00:01:58.673 --> 00:02:00.611
+of cells called a rosette.
+
+00:02:00.871 --> 00:02:03.289
+Here is the catch. Five planes.
+
+00:02:03.668 --> 00:02:05.806
+Ninety-five pixels on each side.
+
+00:02:05.986 --> 00:02:10.882
+Half a second per pixel. That adds up
+to over six hours of signal collection.
+
+00:02:11.262 --> 00:02:12.721
+And the tissue was fixed.
+
+00:02:13.100 --> 00:02:16.677
+Compare different ages, and you are
+looking at different organoids.
+
+00:02:16.937 --> 00:02:22.152
+Oxford’s STAMP project aims to combine
+Raman imaging, materials and AI to
+
+00:02:22.212 --> 00:02:25.150
+follow proteins and
+metabolites in living tissue.
+
+00:02:25.410 --> 00:02:29.506
+What if we choose just one kind of
+chemical change and watch it fast?
+
+00:02:30.402 --> 00:02:33.182
+Come right up to the
+boundary of our gold cell.
+
+00:02:33.282 --> 00:02:37.302
+This flexible skin is built
+largely from fats called lipids.
+
+00:02:37.362 --> 00:02:41.192
+Brent Stockwell’s team wants to map
+how lipids change as skin becomes
+
+00:02:41.202 --> 00:02:45.512
+inflamed. One challenge is knowing
+which cells you are looking at.
+
+00:02:45.522 --> 00:02:48.845
+A fatty patch could mean cells
+changed their chemistry.
+
+00:02:48.855 --> 00:02:51.352
+Or a different kind of cell just moved in.
+
+00:02:51.362 --> 00:02:53.752
+In a related study called REDCAT,
+
+00:02:53.762 --> 00:02:56.792
+researchers looked at a
+fixed human lymph node.
+
+00:02:56.802 --> 00:03:00.072
+They used fluorescent markers
+to help identify cells,
+
+00:03:00.082 --> 00:03:04.672
+then lined those images up with Raman
+measurements of the very same region.
+
+00:03:04.682 --> 00:03:09.392
+With forty-eight protein markers, they
+could distinguish nine cell clusters.
+
+00:03:09.402 --> 00:03:13.712
+Now you can ask, within one group, how
+much lipid signal do I see compared
+
+00:03:13.722 --> 00:03:17.862
+with protein? That ratio gives
+a useful chemical fingerprint.
+
+00:03:18.242 --> 00:03:21.352
+Many different mixtures of
+fats could still produce it.
+
+00:03:21.362 --> 00:03:24.582
+So the image tells us
+where chemistry differs.
+
+00:03:24.642 --> 00:03:28.302
+To learn how fast a cell
+responds, we need another trick.
+
+00:03:29.322 --> 00:03:31.222
+See that star-shaped cell?
+
+00:03:31.322 --> 00:03:34.622
+In the brain, cells like
+these are called astrocytes.
+
+00:03:34.762 --> 00:03:36.542
+They help support neurons.
+
+00:03:36.602 --> 00:03:38.952
+At MIT, Ed Boyden's team wants
+
+00:03:38.962 --> 00:03:42.502
+to watch several immune
+signals in aging astrocytes.
+
+00:03:42.522 --> 00:03:45.752
+Here's why. In a mouse
+study, about one percent
+
+00:03:45.762 --> 00:03:48.832
+of young striatal astrocytes
+had detectable messages
+
+00:03:48.842 --> 00:03:51.552
+for an immune protein called C3.
+
+00:03:51.562 --> 00:03:54.432
+In old mice, it was twenty-five percent.
+
+00:03:54.442 --> 00:03:56.232
+Are more cells switching on?
+
+00:03:56.242 --> 00:03:58.032
+Or do they stay on longer?
+
+00:03:58.042 --> 00:04:01.312
+One snapshot could look
+identical either way.
+
+00:04:01.322 --> 00:04:04.112
+To find out, you need
+a trace for each cell.
+
+00:04:04.122 --> 00:04:08.102
+But if every sensor glows green,
+how do you tell them apart?
+
+00:04:08.202 --> 00:04:12.632
+In a separate experiment, Boyden
+and colleagues exploited a trick.
+
+00:04:12.642 --> 00:04:16.592
+Under illumination, some
+reporters dim faster than others.
+
+00:04:16.602 --> 00:04:20.552
+Fit the mixture of fading curves,
+and you can separate the signals.
+
+00:04:20.562 --> 00:04:24.832
+In cultured fibroblasts, they tracked
+four signaling enzymes every two
+
+00:04:24.842 --> 00:04:26.552
+minutes for an hour.
+
+00:04:26.562 --> 00:04:28.472
+That's a way to read out timing.
+
+00:04:28.482 --> 00:04:30.592
+It still leaves a blind spot.
+
+00:04:30.602 --> 00:04:33.262
+What if the signal is a physical tug?
+
